@@ -1,0 +1,8 @@
+# Local browser diagnostics and screenshots
+.chrome-profile/
+live-page.png
+.projects
+
+# Operating system files
+Thumbs.db
+.DS_Store
