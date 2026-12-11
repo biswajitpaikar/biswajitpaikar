@@ -1,19 +1,23 @@
 /* Portfolio interactions: lightweight, dependency-free and accessible. */
 const skills = [
-  ['Siemens S7-1200',92,'fa-microchip'],['Siemens S7-1500',90,'fa-microchip'],['Siemens PCS7',82,'fa-diagram-project'],['WinCC',91,'fa-display'],['TIA Portal',93,'fa-code'],['SCADA',91,'fa-chart-line'],['PLC Programming',94,'fa-laptop-code'],['HMI Development',89,'fa-tablet-screen-button'],['SQL Server',82,'fa-database'],['Industrial Networking',88,'fa-network-wired'],['Profinet',90,'fa-link'],['Modbus TCP/IP',87,'fa-arrows-left-right-to-line'],['OPC',84,'fa-plug'],['VFD Commissioning',86,'fa-bolt'],['SIMOCODE',81,'fa-gears'],['Electrical Troubleshooting',92,'fa-screwdriver-wrench']
+  ['Siemens Automation','PCS 7 (Single & Multi-Project Architecture); SIMATIC Manager; S7-400H (410-5H, 412, 416); S7-300 (312, 319); S7-1200/S7-1500; CFC/SFC Engineering; APL Standard Libraries; ES/OS Configuration; Redundant Systems Engineering','fa-microchip'],
+  ['SCADA & HMI','WinCC 7.5/8.0/8.1; WinCC Advanced; WinCC Professional; WinCC Unified; OS Tagging & Graphics Development','fa-display'],
+  ['Drives & Motor Control','SIMOCODE Pro; SINAMICS G120C/G120X; Soft Starters; STARTER Software','fa-gears'],
+  ['Communication','Profinet; Profibus; MPI; Ethernet; MRP Ring Topology','fa-network-wired'],
+  ['Other','FAT/SAT Execution; DCS Commissioning; I/O Loop Checking; Panel Diagnostics; Electrical Wiring; AutoCAD; MS Office','fa-screwdriver-wrench']
 ];
 const projects = [
-  {title:'Pharma Vessel Automation',category:'process',industry:'Pharmaceutical',image:'assets/images/projects/pharma-vessel/vessel-scada.jpg',icon:'fa-flask',url:'https://www.freelancer.in/portfolio-items/11210579-pharma-vessel-automation',overview:'PLC logic and SCADA graphics engineering for batch and utility processes, with reliable interlocks, alarms, FAT support and remote commissioning assistance.',challenge:'Deliver controlled batch and utility operation while giving operators clear visibility of alarms and process status.',solution:'Developed PLC sequencing and WinCC graphics with structured alarms, monitoring and tested operating interlocks.',stack:['PLC','SCADA','HMI','FAT'],role:'PLC programming, SCADA screen development and commissioning support.'},
-  {title:'Industrial Boiler Automation',category:'process',industry:'Process Industry',image:'assets/images/projects/industrial-boiler/boiler-tia-portal.jpg',icon:'fa-fire-burner',url:'https://www.freelancer.in/portfolio-items/11210546-industrial-boiler-automation',overview:'PLC programming, SCADA configuration, on-site testing, I/O validation and performance optimization for safe, stable boiler operation.',challenge:'Maintain safe process control while validating field signals and operating sequences on site.',solution:'Implemented and tested PLC logic and WinCC SCADA, then completed I/O validation, diagnostics and commissioning.',stack:['S7-1200/1500','TIA Portal','WinCC','VFD'],role:'Logic development, graphics, testing, reporting and commissioning.'},
-  {title:'Blast Furnace Automation PCS 7',category:'process',industry:'Steel & Metals',image:'assets/images/projects/blast-furnace-pcs7/blast-furnace-hmi.jpg',icon:'fa-industry',url:'https://www.freelancer.in/portfolio-items/11210568-blast-furnace-automation-pcs7',overview:'PCS 7 commissioning work covering DCS I/O checking, MCC and RIO diagnostics, SIMOCODE and VFD configuration, and network redundancy validation.',challenge:'Validate a high-availability control environment with distributed motor control and reliable network communication.',solution:'Performed systematic I/O and panel diagnostics, configured field control devices and validated redundant network health.',stack:['PCS 7','SIMOCODE','VFD','DCS'],role:'DCS commissioning, diagnostics, configuration and network validation.'},
-  {title:'WinCC Reporting System',category:'software',industry:'Industrial Software',image:'https://picsum.photos/seed/reporting-dashboard/700/430',icon:'fa-chart-pie',overview:'Reporting workflow that turns plant data into clear, useful operational information.',challenge:'Make process information easier to review and share.',solution:'Designed a structured reporting workflow around WinCC and operational data.',stack:['WinCC','SQL Server','Reporting'],role:'Industrial reporting and data workflow engineering.'},
-  {title:'SQL Report Automation',category:'software',industry:'Industrial Software',image:'https://picsum.photos/seed/sql-data/700/430',icon:'fa-database',overview:'Automated report generation and data handling for faster access to production insights.',challenge:'Reduce repetitive manual reporting work.',solution:'Organized data retrieval and report-generation workflows using SQL Server.',stack:['SQL Server','Automation'],role:'Data handling and report automation.'},
-  {title:'User Management Tool',category:'software',industry:'Industrial Software',image:'https://picsum.photos/seed/access-control/700/430',icon:'fa-user-shield',overview:'Streamlined tool for controlled application administration and user access.',challenge:'Make permissions easier to manage without losing control.',solution:'Created a practical management workflow focused on secure administration.',stack:['C#','SQL Server','Security'],role:'Application and database development.'}
+  {title:'Pharmaceutical Vessel Automation',category:'process',industry:'D.D. Enterprises',image:'assets/images/projects/pharma-vessel/vessel-scada.jpg',icon:'fa-flask',url:'https://www.freelancer.in/portfolio-items/11210579-pharma-vessel-automation',overview:'Developed PLC logic and SCADA graphics, alarms, trends, and data logging for a pharmaceutical vessel automation project. Worked with batch process control and 21 CFR Part 11 compliance, SQL-based report generation, and supported FAT, SAT, and on-site/remote commissioning.',challenge:'Batch process control, compliant reporting and traceable operational data for pharmaceutical production.',solution:'PLC and SCADA engineering with alarms, trends, data logging, SQL reports, FAT/SAT and commissioning support.',stack:['S7-1500 / S7-1200','TIA Portal V19–V21','WinCC V8.0 / V8.1 / Unified'],role:'PLC logic, SCADA graphics, alarms, trends, data logging, compliance reporting and commissioning support.'},
+  {title:'Boiler Automation System',category:'process',industry:'Hindustan Gum & Chemicals Ltd. via Cheema Boilers Ltd.',image:'assets/images/projects/industrial-boiler/boiler-tia-portal.jpg',icon:'fa-fire-burner',url:'https://www.freelancer.in/portfolio-items/11210546-industrial-boiler-automation',overview:'Developed and modified PLC logic for boiler control systems, designed SCADA graphics for monitoring and control, and executed on-site commissioning including I/O validation, diagnostics, and performance optimization.',challenge:'Reliable boiler monitoring and control with validated field I/O and stable process performance.',solution:'PLC logic modifications, SCADA graphics engineering, commissioning, diagnostics and performance optimization.',stack:['S7-1200 / S7-1500','TIA Portal V19–V20','WinCC Professional / Advanced'],role:'PLC development, SCADA design, I/O validation, diagnostics and on-site commissioning.'},
+  {title:'Blast Furnace – Material Handling & Injection System',category:'process',industry:'Jindal Steel & Power Ltd., Angul',image:'assets/images/projects/blast-furnace-pcs7/blast-furnace-hmi.jpg',icon:'fa-industry',url:'https://www.freelancer.in/portfolio-items/11210568-blast-furnace-automation-pcs7',overview:'Performed PCS 7 DCS commissioning including I/O checking and loop verification, developed control logic using CFC/SFC, engineered SCADA (OS) graphics, and configured SIMOCODE Pro and SINAMICS VFDs. Implemented and validated MRP ring network redundancy.',challenge:'Commission a redundant blast-furnace material handling and injection control system with field verification and resilient networking.',solution:'PCS 7 DCS commissioning, CFC/SFC control logic, OS graphics, motor-control configuration and MRP ring redundancy validation.',stack:['Siemens PCS 7','SIMATIC Manager','S7-410-5H Redundant System','SIMOCODE','G120 VFDs'],role:'DCS commissioning, I/O and loop checking, control logic, OS graphics, drive configuration and network validation.'}
 ];
 const expertise = [
   ['PLC','Siemens S7-1200, S7-1500, logic design and commissioning','fa-microchip'],['SCADA','WinCC, visualization, alarming and reporting','fa-display'],['DCS','PCS7 concepts and process-oriented automation','fa-diagram-project'],['Networking','Profinet, Modbus TCP/IP and OPC connectivity','fa-network-wired'],['Databases','SQL Server and automated operational reporting','fa-database'],['Programming','PLC logic, HMI engineering and industrial software','fa-code']
 ];
-document.querySelector('#skillsGrid').innerHTML = skills.map(([name,value,icon]) => `<article class="skill-card"><div class="skill-top"><span><i class="fa-solid ${icon}"></i> ${name}</span><small>${value}%</small></div><div class="skill-bar"><span data-value="${value}"></span></div></article>`).join('');
+document.querySelector('#skillsGrid').innerHTML = skills.map(([name,detail,icon], index) => {
+  const technologies = detail.split(';').map(item => item.trim());
+  return `<article class="skill-card skill-group"><div class="skill-card-head"><span class="skill-icon"><i class="fa-solid ${icon}"></i></span><div><small>Capability ${String(index + 1).padStart(2, '0')}</small><h3>${name}</h3></div></div><div class="skill-tags">${technologies.map(technology => `<span>${technology}</span>`).join('')}</div></article>`;
+}).join('');
 const projectGrid = document.querySelector('#projectsGrid');
 function renderProjects(filter='all') { const visible = projects.filter(project => filter === 'all' || project.category === filter); projectGrid.innerHTML = visible.map(project => `<article class="project-card reveal visible"><div class="project-image"><img src="${project.image}" loading="lazy" alt="${project.title} project visual"><span class="project-icon"><i class="fa-solid ${project.icon}"></i></span><span class="project-industry">${project.industry}</span></div><div class="project-body"><h3>${project.title}</h3><p>${project.overview}</p><div class="tags">${project.stack.map(item=>`<span>${item}</span>`).join('')}</div><div class="project-links"><button class="case-trigger" data-project="${projects.indexOf(project)}">Case study <i class="fa-solid fa-arrow-right"></i></button>${project.url ? `<a href="${project.url}" target="_blank" rel="noopener">Freelancer <i class="fa-solid fa-arrow-up-right-from-square"></i></a>` : ''}</div></div></article>`).join(''); }
 renderProjects();
@@ -34,9 +38,49 @@ const toggle=document.querySelector('.theme-toggle');toggle.addEventListener('cl
 const navToggle=document.querySelector('.nav-toggle'),navLinks=document.querySelector('.nav-links');navToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',open);navToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')});document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
 document.querySelector('#year').textContent=new Date().getFullYear();
 const contactForm = document.querySelector('#contactForm');
-contactForm.addEventListener('submit', async event => { event.preventDefault(); const status = contactForm.querySelector('.form-status'), button = contactForm.querySelector('button[type="submit"]'); status.textContent = 'Sending your message…'; button.disabled = true; try { const response = await fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm), headers: { Accept: 'application/json' } }); if (!response.ok) throw new Error('Unable to send'); contactForm.reset(); status.textContent = 'Thank you — your message has been sent successfully.'; } catch { status.textContent = 'Message could not be sent. Please email Biswajit directly at biswajitpaikar5@gmail.com.'; } finally { button.disabled = false; } });
+const googleSheetsEndpoint = 'https://script.google.com/macros/s/AKfycbwCR_OpJHfFtWlfhv9Ok2N-D3gVKmvC8OmANSDsqH50mJpj-gQUL2K-GaABLpZ-3WPmrw/exec';
+contactForm.addEventListener('submit', async event => {
+  event.preventDefault();
+  const status = contactForm.querySelector('.form-status');
+  const button = contactForm.querySelector('button[type="submit"]');
+  const formData = new FormData(contactForm);
+  const message = {
+    name: formData.get('name'),
+    email: formData.get('email'),
+    message: formData.get('message')
+  };
+
+  status.textContent = 'Sending your message…';
+  button.disabled = true;
+
+  const sheetRequest = fetch(googleSheetsEndpoint, {
+    method: 'POST',
+    mode: 'no-cors',
+    // Apps Script receives the JSON string in e.postData.contents. Omitting a
+    // non-simple Content-Type keeps this no-cors request browser-safe.
+    body: JSON.stringify(message)
+  }).catch(() => null);
+
+  const emailRequest = fetch(contactForm.action, {
+    method: 'POST',
+    body: formData,
+    headers: { Accept: 'application/json' }
+  });
+
+  try {
+    const emailResponse = await emailRequest;
+    if (!emailResponse.ok) throw new Error('FormSubmit request failed');
+    await sheetRequest;
+    contactForm.reset();
+    status.textContent = 'Thank you — your message has been sent successfully.';
+  } catch {
+    status.textContent = 'Message could not be sent. Please email Biswajit directly at biswajitpaikar5@gmail.com.';
+  } finally {
+    button.disabled = false;
+  }
+});
 const chatPanel = document.querySelector('#chatPanel'), chatToggle = document.querySelector('.chat-toggle'), chatClose = document.querySelector('.chat-close'), chatForm = document.querySelector('#chatForm'), chatInput = document.querySelector('#chatInput'), chatMessages = document.querySelector('#chatMessages');
-const chatAnswers = { projects: 'Biswajit has delivered automation work for pharmaceutical vessels, industrial boilers and blast furnace PCS 7 systems. Visit the Portfolio section to open each case study.', skills: 'His core skills include Siemens S7 PLCs, TIA Portal, PCS 7, WinCC, SCADA, Profinet, Modbus TCP/IP, SIMOCODE and SQL Server.', contact: 'You can contact Biswajit at biswajitpaikar5@gmail.com or +91 97489 56375. The contact form below also sends enquiries directly to his email.', experience: 'Biswajit is an Automation Project Engineer at Cotmac Electronics and has 3+ years of industrial automation experience.' };
+const chatAnswers = { projects: 'Biswajit has delivered automation work for pharmaceutical vessels, industrial boilers and blast furnace PCS 7 systems. Visit the Portfolio section to open each case study.', skills: 'His core skills include Siemens PCS 7, SIMATIC Manager, S7-1200/S7-1500, WinCC, CFC/SFC, SIMOCODE Pro, SINAMICS drives, Profinet and MRP ring topology.', contact: 'You can contact Biswajit at biswajitpaikar5@gmail.com or +91 97489 56375. The contact form saves enquiries to his Google Sheet and sends an email notification.', experience: 'Biswajit has been a Project Engineer at Cotmac Electronics Pvt. Ltd., Pune since September 2024.' };
 function addChatMessage(text, role) { const message = document.createElement('div'); message.className = `chat-message ${role}`; message.textContent = text; chatMessages.append(message); chatMessages.scrollTop = chatMessages.scrollHeight; }
 function answerChat(question) { const text = question.toLowerCase(); if (/project|portfolio|pharma|boiler|blast/.test(text)) return chatAnswers.projects; if (/skill|plc|scada|pcs|wincc|tia|technology/.test(text)) return chatAnswers.skills; if (/contact|email|phone|hire|message/.test(text)) return chatAnswers.contact; if (/experience|cotmac|work/.test(text)) return chatAnswers.experience; return 'I can help with Biswajit’s projects, skills, experience, or contact details. Try asking “What are his key skills?”'; }
 function openChat() { chatPanel.hidden = false; chatToggle.setAttribute('aria-expanded', 'true'); chatInput.focus(); }
